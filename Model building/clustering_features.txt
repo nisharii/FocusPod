@@ -1,0 +1,25 @@
+study_hours_per_day
+time_management_score
+attention_capacity
+focus_consistency
+sensory_regulation
+sleep_hours
+screen_time
+mental_health_rating
+stress_level
+exam_anxiety_score
+wellbeing_index
+motivation_level
+motivation_engagement
+attendance_percentage
+cognitive_load
+exam_score
+env_Cafe
+env_Co-Learning Group
+env_Dorm
+env_Library
+env_Quiet Room
+learn_Auditory
+learn_Kinesthetic
+learn_Reading
+learn_Visual
